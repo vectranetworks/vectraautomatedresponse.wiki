@@ -8,9 +8,9 @@ Utilize the following links to obtain your desired flavor of VAR.
 [Vectra Automated Response](https://github.com/vectranetworks/vectraautomatedresponse)
 
 ## Docker Compose
-[Vectra Automated Response Docker](https://github.com/vectranetworks/vectraautomatedresponse_docker)
+[Vectra Automated Response - Docker](https://github.com/vectranetworks/vectraautomatedresponse_docker)
 
 ## Kubernetes
-[Vectra Automated Response Kubernetes](https://github.com/vectranetworks/vectraautomatedresponse_kubernetes)
+[Vectra Automated Response - Kubernetes](https://github.com/vectranetworks/vectraautomatedresponse_kubernetes)
 
 
