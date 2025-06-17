@@ -1,5 +1,3 @@
-# Vectra Automated Response (VAR)
-
 This Wiki is the entry point into the Vectra Automated Response Compilation.
 
 Currently, VAR can be run as a standalone script, using Docker and Docker Compose, or with Kubernetes.
