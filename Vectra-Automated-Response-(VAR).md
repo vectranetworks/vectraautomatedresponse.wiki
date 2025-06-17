@@ -5,12 +5,12 @@ Currently, VAR can be run as a standalone script, using Docker and Docker Compos
 Utilize the following links to obtain your desired flavor of VAR.
 
 ## Codebase
-[vectraautomatedresponse](https://github.com/vectranetworks/vectraautomatedresponse)
+[Vectra Automated Response](https://github.com/vectranetworks/vectraautomatedresponse)
 
 ## Docker Compose
-[vectraautomatedresponse_docker](https://github.com/vectranetworks/vectraautomatedresponse_docker)
+[Vectra Automated Response Docker](https://github.com/vectranetworks/vectraautomatedresponse_docker)
 
 ## Kubernetes
-[vectraautomatedresponse_kubernetes](https://github.com/vectranetworks/vectraautomatedresponse_kubernetes)
+[Vectra Automated Response Kubernetes](https://github.com/vectranetworks/vectraautomatedresponse_kubernetes)
 
 
